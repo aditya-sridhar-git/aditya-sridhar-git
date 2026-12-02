@@ -24,27 +24,25 @@ I care about writing code that is reliable and scalable, not just functional. I'
 
 ## Selected Work
 
-### VoiceBridge <a href="https://github.com/aditya-sridhar-git/voice-bridge"><img src="https://cdn.simpleicons.org/github/181717/white" height="20" alt="GitHub" /></a>
-🥇 **1st Place, Honeywell Designathon 2026**
+#### VoiceBridge <a href="https://github.com/aditya-sridhar-git/voice-bridge"><img src="https://cdn.simpleicons.org/github/181717/white" height="18" alt="GitHub" /></a> · 🥇 1st Place, Honeywell Designathon 2026
 
 A 5-stage emotion-preserving accent-conversion pipeline that translates Indian-accented speech into American or British English without losing the speaker's tone. Built on faster-whisper, Wav2Vec2 speech-emotion recognition, ECAPA-TDNN speaker embeddings, and OpenVoice v2 with MeloTTS, plus a humanization stage for pitch, energy and duration. A FastAPI backend streams live logs to a React dashboard over SSE.
 
 **Tech:** Python · FastAPI · React · OpenVoice v2 · librosa · Pedalboard
 
-### Taproot <a href="https://github.com/aditya-sridhar-git/Craft-N-Code-Karnataka"><img src="https://cdn.simpleicons.org/github/181717/white" height="20" alt="GitHub" /></a>
-🥈 **2nd Place, Craft-N-Code Karnataka 2026**
+#### Taproot <a href="https://github.com/aditya-sridhar-git/Craft-N-Code-Karnataka"><img src="https://cdn.simpleicons.org/github/181717/white" height="18" alt="GitHub" /></a> · 🥈 2nd Place, Craft-N-Code Karnataka 2026
 
 A five-minute maths and science check-up that traces where a student is stuck back through the tree of earlier skills to find the root gap, then helps them fix it and climb back up.
 
 **Tech:** Next.js · TypeScript · Tailwind CSS · Groq · Playwright
 
-### AI-SOC Platform
+#### AI-SOC Platform
 
 A dual-mode correlation engine that processes alerts across 3 parallel detection paths and identifies MITRE ATT&CK patterns with confidence up to 0.95, cutting incident-creation time to under 5 seconds. Fault-tolerance safeguards (circuit breakers, Redis-backed dead-letter queue) keep it reliable under load, and correlated alerts are grouped into incidents by weighted confidence score.
 
 **Tech:** Python · Redis · MITRE ATT&CK
 
-### Multi-Agent Shopify Workflow Automation <a href="https://github.com/aditya-sridhar-git/Multi-Agent-Framework-for-Shopify-Workflow-Automation-Langchain-n8n"><img src="https://cdn.simpleicons.org/github/181717/white" height="20" alt="GitHub" /></a>
+#### Multi-Agent Shopify Workflow Automation <a href="https://github.com/aditya-sridhar-git/Multi-Agent-Framework-for-Shopify-Workflow-Automation-Langchain-n8n"><img src="https://cdn.simpleicons.org/github/181717/white" height="18" alt="GitHub" /></a>
 
 A tri-agent LangChain system that evaluates SKU profitability and runs ML-driven stockout risk assessments, closing the loop with an n8n workflow that triggers automated repricing through the Shopify Admin API.
 
@@ -150,20 +148,20 @@ A tri-agent LangChain system that evaluates SKU profitability and runs ML-driven
 - **AWS Cloud Technical Essentials** (Amazon Web Services)<br/>
   Compute, networking, storage, databases, monitoring and scaling on AWS
 
-<img src="https://nptel.ac.in/favicon.ico" height="16" /> **NPTEL**
-- 🥇 **Data Science for Engineers** (IIT Madras): **Top Scorer, All India Rank 1**<br/>
+<img src="assets/nptel.png" height="16" /> **NPTEL**
+- 🥇 **Data Science for Engineers** (IIT Madras): **98%**, Top Scorer, All India Rank 1<br/>
   Data analysis in R, linear algebra, statistics, regression, classification and clustering
 - **Decision Modeling**: **94%**<br/>
   Data analytics, queuing theory, simulation and network models
 
 ## Achievements
 
-- 🥇 <img src="https://www.google.com/s2/favicons?domain=honeywell.com&sz=64" height="16" /> **1st Place, Honeywell Designathon 2026** (₹75,000 Cash Prize)
+- 🥇 **1st Place, Honeywell Designathon 2026** (₹75,000 Cash Prize)
 - 🥈 **2nd Place, Craft-N-Code Karnataka 2026**
 
 ## Leadership
 
-<img src="https://www.google.com/s2/favicons?domain=acm.org&sz=64" height="16" /> **Projects and Research Head, ACM RVCE**; Junior Core Team Member, Accelerate RVCE (CS Club of RVCE)
+**Projects and Research Head, ACM RVCE**; Junior Core Team Member, Accelerate RVCE (CS Club of RVCE)
 
 ---
 
